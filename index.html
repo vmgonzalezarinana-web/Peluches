@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ositos de Amor | Tienda de Peluches</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ENCABEZADO Y MENU -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="#inicio" class="logo">🧸 Ositos<span> de Amor</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Peluches</a></li>
+                <li><a href="#categorias">Categorías</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+
+            <button class="cart-button" id="cartButton">
+                🛒 <span id="cartCount">0</span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- PORTADA -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <span class="tag">💗 EL AMOR SE REGALA</span>
+            <h1>Un abrazo suave<br>en cada <span>osito</span></h1>
+            <p>
+                Encuentra el compañero perfecto para regalar,
+                abrazar y llenar tus días de ternura.
+            </p>
+            <a href="#productos" class="btn-primary">Ver peluches 🧸</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1559454403-b8fb88521f11?w=800"
+                 alt="Hermosos peluches de ositos">
+        </div>
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section class="benefits">
+        <div class="benefit">
+            <span>🚚</span>
+            <div>
+                <h3>Envíos a domicilio</h3>
+                <p>Recibe tu osito en casa</p>
+            </div>
+        </div>
+
+        <div class="benefit">
+            <span>💝</span>
+            <div>
+                <h3>Regalos especiales</h3>
+                <p>Detalles llenos de amor</p>
+            </div>
+        </div>
+
+        <div class="benefit">
+            <span>⭐</span>
+            <div>
+                <h3>Máxima calidad</h3>
+                <p>Peluches suaves y bonitos</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATEGORIAS -->
+    <section class="categories section" id="categorias">
+        <div class="section-title">
+            <span>ENCUENTRA TU FAVORITO</span>
+            <h2>Nuestras categorías</h2>
+            <p>Hay un osito especial para cada ocasión.</p>
+        </div>
+
+        <div class="category-grid">
+            <button class="category-card" data-filter="gigantes">
+                <img src="https://images.unsplash.com/photo-1562040506-a9b32cb51b94?w=500"
+                     alt="Osito de peluche">
+                <h3>Ositos gigantes</h3>
+                <p>Abrazos enormes</p>
+            </button>
+
+            <button class="category-card" data-filter="romanticos">
+                <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=500"
+                     alt="Regalo romántico">
+                <h3>Románticos</h3>
+                <p>Regalos con amor</p>
+            </button>
+
+            <button class="category-card" data-filter="pequenos">
+                <img src="https://images.unsplash.com/photo-1559454403-b8fb88521f11?w=500"
+                     alt="Ositos pequeños">
+                <h3>Ositos pequeños</h3>
+                <p>Pequeños compañeros</p>
+            </button>
+        </div>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section class="products section" id="productos">
+        <div class="section-title">
+            <span>NUESTROS FAVORITOS</span>
+            <h2>Peluches destacados</h2>
+            <p>Elige tu favorito y llévalo a casa.</p>
+        </div>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="todos">Todos</button>
+            <button class="filter-btn" data-filter="gigantes">Gigantes</button>
+            <button class="filter-btn" data-filter="romanticos">Románticos</button>
+            <button class="filter-btn" data-filter="pequenos">Pequeños</button>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+
+            <article class="product-card" data-category="gigantes">
+                <div class="product-image">
+                    <span class="product-label">Popular</span>
+                    <img src="https://images.unsplash.com/photo-1562040506-a9b32cb51b94?w=600"
+                         alt="Osito gigante">
+                </div>
+                <div class="product-info">
+                    <h3>Osito Gigante Teddy</h3>
+                    <p>Suave, grande y abrazable.</p>
+                    <div class="product-bottom">
+                        <strong>$899 MXN</strong>
+                        <button class="add-button" data-name="Osito Gigante Teddy" data-price="899">
+                            + Agregar
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="romanticos">
+                <div class="product-image">
+                    <span class="product-label">Oferta</span>
+                    <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=600"
+                         alt="Osito para regalar">
+                </div>
+                <div class="product-info">
+                    <h3>Osito Corazón</h3>
+                    <p>Un regalo lleno de ternura.</p>
+                    <div class="product-bottom">
+                        <strong>$450 MXN</strong>
+                        <button class="add-button" data-name="Osito Corazón" data-price="450">
+                            + Agregar
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="pequenos">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1559454403-b8fb88521f11?w=600"
+                         alt="Osito pequeño">
+                </div>
+                <div class="product-info">
+                    <h3>Osito Mini</h3>
+                    <p>Pequeño y perfecto para llevar.</p>
+                    <div class="product-bottom">
+                        <strong>$199 MXN</strong>
+                        <button class="add-button" data-name="Osito Mini" data-price="199">
+                            + Agregar
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="gigantes">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=600"
+                         alt="Peluche de oso">
+                </div>
+                <div class="product-info">
+                    <h3>Osito Café</h3>
+                    <p>El compañero ideal para dormir.</p>
+                    <div class="product-bottom">
+                        <strong>$699 MXN</strong>
+                        <button class="add-button" data-name="Osito Café" data-price="699">
+                            + Agregar
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="romanticos">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600"
+                         alt="Regalo de peluche">
+                </div>
+                <div class="product-info">
+                    <h3>Osito Rosa</h3>
+                    <p>Ideal para sorprender a alguien.</p>
+                    <div class="product-bottom">
+                        <strong>$399 MXN</strong>
+                        <button class="add-button" data-name="Osito Rosa" data-price="399">
+                            + Agregar
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="pequenos">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600"
+                         alt="Peluche tierno">
+                </div>
+                <div class="product-info">
+                    <h3>Osito Dormilón</h3>
+                    <p>Un pequeño amigo para tus días.</p>
+                    <div class="product-bottom">
+                        <strong>$249 MXN</strong>
+                        <button class="add-button" data-name="Osito Dormilón" data-price="249">
+                            + Agregar
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- PROMOCION -->
+    <section class="promotion">
+        <div>
+            <span>💗 UNA OFERTA ESPECIAL</span>
+            <h2>¡Regala abrazos<br>sin motivo!</h2>
+            <p>Los mejores momentos comienzan con un pequeño detalle.</p>
+            <a href="#productos" class="btn-light">Comprar ahora</a>
+        </div>
+        <div class="promotion-emoji">🧸💝</div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section class="about section" id="nosotros">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1559454403-b8fb88521f11?w=700"
+                 alt="Colección de ositos">
+        </div>
+        <div class="about-content">
+            <span>CON MUCHO AMOR</span>
+            <h2>Más que peluches, creamos sonrisas.</h2>
+            <p>
+                En Ositos de Amor creemos que un peluche puede transmitir
+                cariño, amistad y felicidad. Por eso seleccionamos
+                ositos especiales para acompañarte en cada momento.
+            </p>
+            <a href="#contacto" class="btn-primary">Conócenos más</a>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contact section" id="contacto">
+        <div class="section-title">
+            <span>ESTAMOS PARA TI</span>
+            <h2>¡Contáctanos!</h2>
+            <p>¿Tienes alguna duda? Envíanos un mensaje.</p>
+        </div>
+
+        <form id="contactForm" class="contact-form">
+            <input type="text" id="contactName" placeholder="Tu nombre" required>
+            <input type="email" id="contactEmail" placeholder="Tu correo electrónico" required>
+            <textarea id="contactMessage" placeholder="Escribe tu mensaje..." required></textarea>
+            <button type="submit" class="btn-primary">Enviar mensaje 💌</button>
+        </form>
+    </section>
+
+    <!-- PIE DE PAGINA -->
+    <footer class="footer">
+        <h2>🧸 Ositos de Amor</h2>
+        <p>Un abrazo suave en cada osito.</p>
+        <div class="social-links">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+        </div>
+        <p class="copyright">© 2026 Ositos de Amor. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- VENTANA DEL CARRITO -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <button class="close-cart" id="closeCart">✕</button>
+            <h2>🛒 Mi carrito</h2>
+            <div id="cartItems">
+                <p class="empty-cart">Tu carrito está vacío 🧸</p>
+            </div>
+            <div class="cart-total">
+                <h3>Total: <span id="cartTotal">$0 MXN</span></h3>
+                <button class="btn-primary" id="checkoutButton">Finalizar compra</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
